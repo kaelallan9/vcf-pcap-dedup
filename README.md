@@ -1,0 +1,1 @@
+Deduplicates VCF contact rows extracted alongside pcap metadata from a CSV stream, atomically rewrites the target file, and prints a unified diff.
